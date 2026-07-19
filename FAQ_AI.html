@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🤖 ATLAS AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="bot-avatar">🤖</div>
+      <div>
+        <h1>Campus Coding Club — ATLAS</h1>
+        <p class="status">🟢 Online | Ask me anything about the club</p>
+      </div>
+    </div>
+
+    <div class="chat-window" id="chatWindow">
+      <div class="message bot">
+        <div class="bubble">
+          Hi Human ! I'm ATLAS, your AI friend. Ask me something like <em>"how do I join the club"</em> or <em>"is there a fee"</em>.
+        </div>
+      </div>
+    </div>
+
+    <div class="quick-chips" id="quickChips">
+      <button class="chip">How do I join?</button>
+      <button class="chip">Is there a membership fee?</button>
+      <button class="chip">Do I need coding experience?</button>
+    </div>
+
+    <form id="chatForm" class="chat-input-bar">
+      <input type="text" id="userInput" placeholder="Type your question... 💬" autocomplete="off" />
+      <button type="submit" id="sendBtn">Send!</button>
+    </form>
+
+    <footer>
+      Built by Aditya | CodeAlpha Internship — Task 2 (Rule-based NLP Chatbot)
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
