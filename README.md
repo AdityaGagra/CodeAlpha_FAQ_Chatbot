@@ -4,7 +4,7 @@ An intelligent, rule-based Natural Language Processing (NLP) chatbot designed to
 
 Unlike basic rule-based chatbots that rely on rigid if/else keyword matching, *ATLAS AI* features a custom, from-scratch implementation of an NLP preprocessing pipeline, a *TF-IDF (Term Frequency-Inverse Document Frequency) Vectorizer, and a **Cosine Similarity* engine built entirely in *vanilla JavaScript*.
 
-LIVE DEMO : 
+LIVE DEMO : https://adityagagra.github.io/CodeAlpha_FAQ_Chatbot/FAQ_AI.html
 
 ## 🚀 Key Features
 
